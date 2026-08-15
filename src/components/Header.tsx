@@ -58,7 +58,7 @@ export default function Header({
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-base font-bold text-slate-100 tracking-tight sm:text-lg">
-              <span className="text-emerald-400">BioExhibit</span>
+              <span className="text-emerald-400">Biobit</span>
               </h1>
               <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-400 border border-emerald-500/20">
                 7.5

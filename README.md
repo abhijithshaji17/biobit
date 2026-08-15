@@ -1,4 +1,4 @@
-# BioExhibit: Drug & Alcohol Abuse
+# Biobit: Drug & Alcohol Abuse
 
 An interactive educational web application based on Class 12 Biology (Chapter 7, Section 7.5).
 

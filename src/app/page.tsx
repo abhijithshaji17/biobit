@@ -130,7 +130,7 @@ export default function Home() {
             Designed for educational pair study and exam preparation. Preserves complete scientific accuracy with plant sources, chemical names, receptor sites, withdrawal symptoms, and prevention strategies.
           </p>
           <div className="text-[11px] text-slate-600">
-            © Bioexhibit - Interactive Educational Experience
+            © Biobit - Interactive Educational Experience
           </div>
         </div>
       </footer>
